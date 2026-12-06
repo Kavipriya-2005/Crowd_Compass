@@ -7,7 +7,7 @@ Most daily games ask what you know. Crowd Compass asks what everyone else thinks
 Built with [Devvit Web](https://developers.reddit.com/) for Reddit's Daily Games hackathon.
 
 - **Demo:** r/crowd_compass_dev (open the latest "Crowd Compass" post)
-- **App listing:** https://developers.reddit.com/apps/crowd-compass (private, visible to the owner only)
+- **App listing:** https://developers.reddit.com/apps/Crowd_Compass_Dev (public)
 
 <!-- Add screenshots here, e.g.
 ![Splash](docs/splash.png) ![Reveal](docs/reveal.png) ![End card](docs/end-card.png)
