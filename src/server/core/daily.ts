@@ -5,7 +5,7 @@ import { parseSubmission, poolFor, prevDay, todayKey, type Spectrum } from './ro
 
 const harvest = async (threadId: string): Promise<Spectrum[]> => {
   const comments = await reddit
-    .getComments({ postId: threadId, sort: 'top', limit: 50, pageSize: 50 })
+    .getComments({ postId: threadId as `t3_${string}`, sort: 'top', limit: 50, pageSize: 50 })
     .all();
   comments.sort((a, b) => b.score - a.score);
 
